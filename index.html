@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sideout Play — Sideout Studios</title>
+  <style>
+    :root {
+      --bg: #0c0f12;
+      --surface: #141a21;
+      --emerald: #00e676;
+      --text: #ffffff;
+      --muted: #b0bcc8;
+      --border: rgba(0, 230, 118, 0.25);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #122026 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .container {
+      width: min(920px, 92%);
+      margin: 0 auto;
+      padding: 48px 0;
+      flex: 1;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 32px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 230, 118, 0.14);
+      border: 1px solid rgba(0, 230, 118, 0.45);
+      color: var(--emerald);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 10px; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; max-width: 640px; margin: 0 auto; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin: 24px 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    .card h2 {
+      font-size: 1rem;
+      color: var(--emerald);
+      margin-bottom: 8px;
+    }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 26px;
+    }
+    a.btn {
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      background: var(--emerald);
+      color: #0c0f12;
+    }
+    a.btn.secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+    footer {
+      text-align: center;
+      padding: 24px 16px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    footer a { color: var(--emerald); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="badge">SIDEOUT STUDIOS • VERSÃO 1.0</div>
+      <h1>Sideout Play</h1>
+      <p class="subtitle">
+        Reprodutor multimédia Android desenvolvido pela <strong>Sideout Studios</strong> para música e vídeo offline
+        (Sideout Cinema), equalizador DSP avançado e integração oficial com o canal <strong>@SideoutStudios</strong>.
+      </p>
+      <div class="links">
+        <a class="btn" href="privacy.html">Política de Privacidade</a>
+        <a class="btn secondary" href="https://www.youtube.com/@SideoutStudios" target="_blank" rel="noopener">Canal no YouTube</a>
+        <a class="btn secondary" href="https://facebook.com/sideoutstudios" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Áudio & Vídeo Offline</h2>
+        <p>Organize e reproduza músicas e vídeos do dispositivo por Pastas, Artistas, Álbuns e Playlists com memória da última faixa.</p>
+      </article>
+      <article class="card">
+        <h2>Sideout Cinema & Widgets</h2>
+        <p>Reprodução de vídeo em ecrã inteiro com controlos automáticos e 4 widgets para o ecrã inicial do telemóvel.</p>
+      </article>
+      <article class="card">
+        <h2>Contacto</h2>
+        <p>
+          Desenvolvedor: Lisboa Paulo Cossa (CEO, Sideout Studios)<br />
+          Moçambique, Maputo, Matola Gare<br />
+          WhatsApp: +258844842362<br />
+          Email: sideoutgroup@gmail.com
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Sideout Studios. Todos os direitos reservados. • <a href="privacy.html">Política de Privacidade</a>
+  </footer>
+</body>
+</html>
